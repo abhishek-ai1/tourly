@@ -1,0 +1,15 @@
+# Ignore VCS and local configuration
+.git
+.gitignore
+.vscode/
+.devcontainer/
+
+# Do not include the Dockerfile or dockerignore itself in the image context
+Dockerfile
+.dockerignore
+
+# Node artifacts (if any)
+node_modules/
+
+# OS files
+.DS_Store

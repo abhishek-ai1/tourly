@@ -1,0 +1,29 @@
+# Development override: bind-mount local files for live editing
+services:
+  web:
+    # Development overrides: bind-mount local files for live editing
+    volumes:
+      - ./:/usr/share/nginx/html:ro
+    environment:
+      - NGINX_HOST=localhost
+    # Reduce resource limits for dev convenience
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 512M
+        reservations:
+          cpus: "1"
+          memory: 256M
+    # Enable more verbose logging in dev
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "20m"
+        max-file: "5"
+        labels: "service=tourly-web,environment=development"
+
+networks:
+  default:
+    driver: bridge
+    name: tourly-net
