@@ -1,10 +1,8 @@
 <div align="center">
   
-  ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/tourly)
-  ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/tourly?style=social)
-  ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/tourly?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-  [![YouTube Video Views](https://img.shields.io/youtube/views/FYFmQEpZywc?style=social)](https://youtu.be/FYFmQEpZywc)
+  ![GitHub repo size](https://img.shields.io/github/repo-size/abhishek-ai1/tourly)
+  ![GitHub stars](https://img.shields.io/github/stars/abhishek-ai1/tourly?style=social)
+  ![GitHub forks](https://img.shields.io/github/forks/abhishek-ai1/tourly?style=social)
 
   <br />
   <br />
@@ -38,13 +36,13 @@ To run **Tourly** locally, run this command on your git bash:
 Linux and macOS:
 
 ```bash
-sudo git clone https://github.com/codewithsadee/tourly.git
+sudo git clone https://github.com/abhishek-ai1/tourly.git
 ```
 
 Windows:
 
 ```bash
-git clone https://github.com/codewithsadee/tourly.git
+git clone https://github.com/abhishek-ai1/tourly.git
 ```
 
 ### Contact
